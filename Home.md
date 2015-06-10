@@ -1,3 +1,10 @@
+<b><h1>Pogodoview!</h1></b>
+<h2>Struktura Weatherlib</h2>
+
+
+Aplikacja oparta będzie na bibliotece Weatherlib, która to jest zbudowany z trzech różnych warstw: <br>
+
+<b>Modelu danych</b><br>
 <b>Dostawców pogody</b><br>
 <b>Klientów Pogody</b><br>
 
