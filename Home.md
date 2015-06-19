@@ -18,8 +18,7 @@ Obsługiwani są trzy dostawcy pogody:
 <b>3. WeatherUnderground</b></br>
 
 <h2>Model class</h2>
-
-!http://imageshack.com/a/img913/7855/eXZuBF.png! <br>
+![](http://imageshack.com/a/img913/7855/eXZuBF.png) <br>
 <b>CurrentWeather</b> class trzyma dane o aktualnej pogodzie<br>
 <b>WeatherHourForecast</b> trzyma dane o pogodzie w ciągu godziny <br>
 <b>WeatherForecast</b> trzyma dane o pogodzie na przyszłe dni.<br>
